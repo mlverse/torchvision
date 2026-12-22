@@ -7,6 +7,7 @@
 
 ## Documentation
 
+* Fixed typos and minor inconsistencies in `nms()` and `draw_segmentation_masks()` documentation and `_pkgdown.yml`.
 * Fixed typos in the documentation and a vignette (@raus7n, #422).
 
 # torchvision 0.10.0

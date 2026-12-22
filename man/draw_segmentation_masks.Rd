@@ -24,10 +24,11 @@ C value for channel can only be 1 (grayscale) or 3 (RGB).}
 
 \item{masks}{torch_tensor of shape (num_masks, H, W) or (H, W) and dtype bool.}
 
-\item{alpha}{number between 0 and 1 denoting the transparency of the masks.}
+\item{alpha}{number between 0 and 1 denoting the transparency of the masks.
+0 means full transparency, 1 means no transparency.}
 
 \item{colors}{character vector containing the colors
-of the boxes or single color for all boxes. The color can be represented as
+of the masks or single color for all masks. The color can be represented as
 strings e.g. "red" or "#FF00FF". By default, viridis colors are generated for masks}
 }
 \value{

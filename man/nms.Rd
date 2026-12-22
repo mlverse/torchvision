@@ -7,7 +7,7 @@
 nms(boxes, scores, iou_threshold)
 }
 \arguments{
-\item{boxes}{(Tensor[N, 4])): boxes to perform NMS on. They are
+\item{boxes}{(Tensor[N, 4]): boxes to perform NMS on. They are
 expected to be in \eqn{(x_{min}, y_{min}, x_{max}, y_{max})} format with
 \itemize{
 \item \eqn{0 \leq x_{min} < x_{max}} and

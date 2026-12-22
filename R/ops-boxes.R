@@ -5,7 +5,7 @@
 #' lower scoring boxes which have an IoU greater than iou_threshold
 #' with another (higher scoring) box.
 #'
-#' @param boxes  (Tensor\[N, 4\])): boxes to perform NMS on. They are
+#' @param boxes  (Tensor\[N, 4\]): boxes to perform NMS on. They are
 #' expected to be in \eqn{(x_{min}, y_{min}, x_{max}, y_{max})} format with
 #' * \eqn{0 \leq x_{min} < x_{max}} and
 #' * \eqn{0 \leq y_{min} < y_{max}}.
