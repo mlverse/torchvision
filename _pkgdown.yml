@@ -54,7 +54,7 @@ reference:
     - has_concept("combining_transforms")
 
 - title: Target Transforms
-  desc: Transformation functions applied to targets (usualy the `$y` parameter)
+  desc: Transformation functions applied to targets (usually the `$y` parameter)
 - subtitle: Target transformations for object detection
   desc: >
     Functions to convert dataset native targets annotations into object-detection
@@ -70,13 +70,13 @@ reference:
 
 - title: Item Transforms
   desc: >
-    Transformation functions modifying both image (`$x` parameter ) and target
-    (`$y` parameter ) of a single dataset item. Result shall be compatible with
-    `draw_bounding_boxes()` for object-detection items and with `draw_segmentation_mask()`
+    Transformation functions modifying both image (`$x` parameter) and target
+    (`$y` parameter) of a single dataset item. Result shall be compatible with
+    `draw_bounding_boxes()` for object-detection items and with `draw_segmentation_masks()`
     for semantic-segmentation items.
 - subtitle: Unitary item transformations
   desc: >
-    Functions to convert dataset **items** by an **unitary** transformation.
+    Functions to convert dataset **items** by a **unitary** transformation.
   contents:
     - has_concept("item_unitary_transforms")
 - subtitle: Random item transformations
@@ -89,7 +89,7 @@ reference:
   desc: Computer Vision deep-learning Model architectures
 - subtitle: Classification models
   desc: >
-    Model providing a output vector of the size of `num_classes` beeing the
+    Model providing an output vector of the size of `num_classes` being the
     logit probability of each class.
   contents:
    - has_concept("classification_model")
